@@ -31,9 +31,9 @@ Bản miễn phí có 36 màn và thử thách hằng ngày. [Chơi thử một 
 
 ## Support the developer
 
-[Make a one-time contribution on GitHub Sponsors](https://github.com/sponsors/tang-vu?frequency=one-time) to support Tang Vu’s open source work. Sponsorship is optional and does not unlock Deluxe.
+[Make a one-time contribution on GitHub Sponsors](https://github.com/sponsors/tang-vu?frequency=one-time&metadata_campaign=purrl-reef-readme) to support Tang Vu’s open source work. Sponsorship is optional and does not unlock Deluxe.
 
-[Ủng hộ tác giả một lần qua GitHub](https://github.com/sponsors/tang-vu?frequency=one-time) để hỗ trợ các dự án mã nguồn mở của Tang Vu. Khoản ủng hộ là tự nguyện và không mở khóa Deluxe.
+[Ủng hộ tác giả một lần qua GitHub](https://github.com/sponsors/tang-vu?frequency=one-time&metadata_campaign=purrl-reef-readme) để hỗ trợ các dự án mã nguồn mở của Tang Vu. Khoản ủng hộ là tự nguyện và không mở khóa Deluxe.
 
 ## Daily Dive utility
 
