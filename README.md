@@ -1,6 +1,6 @@
 # Purrl Reef
 
-**[Play free](https://purrl-reef.8ndwvxvrgt.workers.dev/?via=github) · [Try today's puzzle](https://purrl-reef.8ndwvxvrgt.workers.dev/?via=github#daily) · [Offline download](https://github.com/tang-vu/purrl-reef/releases/latest/download/Purrl-Reef-Free.zip)**
+**[Play free](https://purrl-reef.8ndwvxvrgt.workers.dev/?via=github) · [Try today's puzzle](https://purrl-reef.8ndwvxvrgt.workers.dev/daily?via=github) · [Offline download](https://github.com/tang-vu/purrl-reef/releases/latest/download/Purrl-Reef-Free.zip)**
 
 Can you clear the first board in just two moves? Follow Pip below the waves, trace a path through matching sea creatures, then bring it back to the start. One closed loop picks up every creature of that color.
 
@@ -11,7 +11,7 @@ Can you clear the first board in just two moves? Follow Pip below the waves, tra
 - Drag through three or more matching neighbors. Diagonal moves count.
 - Draw a loop with at least four creatures, or make an open chain of six to sweep the row where you finish.
 - Collect pearls, watch the direction of the current and save moves for three stars.
-- In Daily Dive, everyone starts on the same board. You have twelve moves to set your best score.
+- In Daily Dive, everyone starts on the same board. You have twelve moves to set your best score. Share a two-row recap where 🟦 is a chain, 🌊 is a row sweep and 🟡 is a loop. The board changes at midnight UTC.
 
 Use a mouse or touchscreen. With the board focused you can also use the arrow keys to move, Space to link, Enter to collect and Esc to cancel.
 
@@ -26,6 +26,18 @@ The free game includes 36 levels and Daily Dive, in English and Vietnamese. Prog
 [Chơi miễn phí](https://purrl-reef.8ndwvxvrgt.workers.dev/?lang=vi&via=github) trên máy tính hoặc điện thoại. Chọn VI nếu giao diện đang là tiếng Anh. Kéo qua ít nhất ba con cùng màu, kể cả theo đường chéo. Khép vòng từ bốn con để gom cả màu. Liệu bạn có thể qua màn đầu trong hai lượt?
 
 Bản miễn phí có 36 màn và thử thách hằng ngày. [Chơi thử một màn Biển sâu](https://purrl-reef.8ndwvxvrgt.workers.dev/?lang=vi&via=github#try) để xem dòng nước đổi hướng sau mỗi lượt. [Bản Deluxe](https://purrl-reef.8ndwvxvrgt.workers.dev/bien-sau) có thêm 60 màn Biển sâu và chế độ Zen, giá 2,99 USD. Điền biểu mẫu hoặc gửi email để nhận hướng dẫn thanh toán.
+
+[Thử thách 12 lượt hôm nay](https://purrl-reef.8ndwvxvrgt.workers.dev/daily?lang=vi&via=github) có cùng bàn khởi đầu cho mọi người. Khi chia sẻ, 🟦 là chuỗi thường, 🌊 là quét hàng và 🟡 là khép vòng.
+
+## Support the developer
+
+[Make a one-time contribution on GitHub Sponsors](https://github.com/sponsors/tang-vu?frequency=one-time) to support Tang Vu’s open source work. Sponsorship is optional and does not unlock Deluxe.
+
+[Ủng hộ tác giả một lần qua GitHub](https://github.com/sponsors/tang-vu?frequency=one-time) để hỗ trợ các dự án mã nguồn mở của Tang Vu. Khoản ủng hộ là tự nguyện và không mở khóa Deluxe.
+
+## Daily Dive utility
+
+The standalone [daily-dive.mjs](daily-dive.mjs) module provides a UTC puzzle seed and a shareable scorecard without player identifiers or moves. The [MIT license](daily-dive.LICENSE) covers that module only. The game, puzzles and artwork are separate.
 
 ## Credits and support
 
