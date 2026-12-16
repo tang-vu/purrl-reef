@@ -1,6 +1,6 @@
 # Purrl Reef
 
-**[Play free](https://purrl-reef.8ndwvxvrgt.workers.dev/?via=github) · [Try today's puzzle](https://purrl-reef.8ndwvxvrgt.workers.dev/daily?via=github) · [Offline download](https://github.com/tang-vu/purrl-reef/releases/latest/download/Purrl-Reef-Free.zip)**
+**[Play free](https://purrl-reef.8ndwvxvrgt.workers.dev/?via=github) · [Get Deluxe on Microsoft Store](https://apps.microsoft.com/detail/9n77gg4cdmgk?cid=reef_github) · [Try today's puzzle](https://purrl-reef.8ndwvxvrgt.workers.dev/daily?via=github) · [Free ZIP](https://github.com/tang-vu/purrl-reef/releases/latest/download/Purrl-Reef-Free.zip)**
 
 Can you clear the first board in just two moves? Follow Pip below the waves, trace a path through matching sea creatures, then bring it back to the start. One closed loop picks up every creature of that color.
 
@@ -19,13 +19,13 @@ The free game includes 36 levels and Daily Dive, in English and Vietnamese. Prog
 
 ## Dive deeper
 
-[Try a Deep Sea board](https://purrl-reef.8ndwvxvrgt.workers.dev/?via=github#try) and watch the current turn after each move. [Purrl Reef Deluxe](https://purrl-reef.8ndwvxvrgt.workers.dev/deluxe) adds 60 Deep Sea levels with double pearls and shifting currents, plus endless Zen mode. The offline edition costs US$2.99 once and has a separate save. Request payment instructions on the product page or by email. The seller sends the download link by email after verifying payment.
+[Try a Deep Sea board](https://purrl-reef.8ndwvxvrgt.workers.dev/?via=github#try) and watch the current turn after each move. [Purrl Reef Deluxe for Windows](https://apps.microsoft.com/detail/9n77gg4cdmgk?cid=reef_github) adds 60 Deep Sea levels with double pearls and shifting currents, plus endless Zen mode. Buy once on Microsoft Store and play all 96 levels offline on a Windows x64 PC. Your progress is saved separately from the web game. A [desktop browser ZIP](https://purrl-reef.8ndwvxvrgt.workers.dev/deluxe#zip) is sold separately.
 
 ## Tiếng Việt
 
 [Chơi miễn phí](https://purrl-reef.8ndwvxvrgt.workers.dev/?lang=vi&via=github) trên máy tính hoặc điện thoại. Chọn VI nếu giao diện đang là tiếng Anh. Kéo qua ít nhất ba con cùng màu, kể cả theo đường chéo. Khép vòng từ bốn con để gom cả màu. Liệu bạn có thể qua màn đầu trong hai lượt?
 
-Bản miễn phí có 36 màn và thử thách hằng ngày. [Chơi thử một màn Biển sâu](https://purrl-reef.8ndwvxvrgt.workers.dev/?lang=vi&via=github#try) để xem dòng nước đổi hướng sau mỗi lượt. [Bản Deluxe](https://purrl-reef.8ndwvxvrgt.workers.dev/bien-sau) có thêm 60 màn Biển sâu và chế độ Zen, giá 2,99 USD. Điền biểu mẫu hoặc gửi email để nhận hướng dẫn thanh toán.
+Bản miễn phí có 36 màn và thử thách hằng ngày. [Chơi thử một màn Biển sâu](https://purrl-reef.8ndwvxvrgt.workers.dev/?lang=vi&via=github#try) để xem dòng nước đổi hướng sau mỗi lượt. [Mua Deluxe trên Microsoft Store](https://apps.microsoft.com/detail/9n77gg4cdmgk?cid=reef_github) để chơi ngoại tuyến cả 96 màn và chế độ Zen trên máy tính Windows x64. Bạn chỉ cần mua một lần. Tiến trình lưu riêng với bản web. [Bản ZIP cho trình duyệt](https://purrl-reef.8ndwvxvrgt.workers.dev/bien-sau#zip) được bán riêng.
 
 [Thử thách 12 lượt hôm nay](https://purrl-reef.8ndwvxvrgt.workers.dev/daily?lang=vi&via=github) có cùng bàn khởi đầu cho mọi người. Khi chia sẻ, 🟦 là chuỗi thường, 🌊 là quét hàng và 🟡 là khép vòng.
 
